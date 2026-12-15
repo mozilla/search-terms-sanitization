@@ -27,6 +27,8 @@ blocklist:
     seed_categories:
       # Methods of torture, mutilation, events involving torture, torturers
       - Torture               
+      # Self-harm & suicide, including methods
+      - Self-harm
     ignore_categories:
       # Pulls in non-objectionable topics:
       # Relating to history & culture
@@ -48,6 +50,8 @@ blocklist:
       - \banti-torture\b
       - \btorture victims?\b
       - \bhuman rights activ
+      # Help-seeking content
+      - \bsuicide prevention\b
     # Search cut off: this topic does not self-limit (351,672 categories uncapped).
     max_level: 4
 
