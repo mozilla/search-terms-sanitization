@@ -58,6 +58,7 @@ Religiously motivated violence,Pejorative,Religious fundamentalism,3,pejoratives
 Buddhist terrorism,Pejorative,Religious terrorism,3,pejoratives
 Christian terrorism,Pejorative,Religious terrorism,3,pejoratives
 Hindu terrorism,Pejorative,Religious terrorism,3,pejoratives
+Jewish terrorism,Pejorative,Religious terrorism,3,pejoratives
 Religious terrorism by continent,Pejorative,Religious terrorism,3,pejoratives
 Religious terrorist incidents,Pejorative,Religious terrorism,3,pejoratives
 Sikh terrorism,Pejorative,Religious terrorism,3,pejoratives
@@ -78,7 +79,6 @@ Islamic State in Nigeria,Pejorative,Islamic extremism in Northern Nigeria,4,pejo
 Islamist conflict in Nigeria,Pejorative,Islamic extremism in Northern Nigeria,4,pejoratives
 Christians executed for refusing to convert to Islam,Pejorative,Islamic terrorism,4,pejoratives
 Images of Islamic terrorism symbols,Pejorative,Islamic terrorism,4,pejoratives
-Islamic Shia terrorism,Pejorative,Islamic terrorism,4,pejoratives
 Islamic terrorism by city,Pejorative,Islamic terrorism,4,pejoratives
 Islamic terrorism by continent,Pejorative,Islamic terrorism,4,pejoratives
 Islamic terrorism by country,Pejorative,Islamic terrorism,4,pejoratives
@@ -122,11 +122,9 @@ Islamism,Pejorative,Islamic fundamentalism,4,pejoratives
 Pan-Islamism,Pejorative,Islamic fundamentalism,4,pejoratives
 Persecution by Muslims,Pejorative,Islamic fundamentalism,4,pejoratives
 Salafi movement,Pejorative,Islamic fundamentalism,4,pejoratives
-Shia fundamentalism,Pejorative,Islamic fundamentalism,4,pejoratives
 Wahhabism,Pejorative,Islamic fundamentalism,4,pejoratives
 Jewish religious nationalism,Pejorative,Jewish fundamentalism,4,pejoratives
 Jewish supremacy,Pejorative,Jewish fundamentalism,4,pejoratives
-Jewish terrorism,Pejorative,Jewish fundamentalism,4,pejoratives
 Neturei Karta,Pejorative,Jewish fundamentalism,4,pejoratives
 Islamism by country,Pejorative,Religious fundamentalism by country,4,pejoratives
 Religious fanaticism in the United Kingdom,Pejorative,Religious fundamentalism by country,4,pejoratives
@@ -150,6 +148,7 @@ Christian terrorism in Australia,Pejorative,Christian terrorism,4,pejoratives
 Christian terrorist incidents,Pejorative,Christian terrorism,4,pejoratives
 Hindu terrorist incidents,Pejorative,Hindu terrorism,4,pejoratives
 Hindutva terrorism,Pejorative,Hindu terrorism,4,pejoratives
+Terrorist incidents attributed to Zionist militant groups,Pejorative,Jewish terrorism,4,pejoratives
 Religious terrorism in Africa,Pejorative,Religious terrorism by continent,4,pejoratives
 Religious terrorism in Asia,Pejorative,Religious terrorism by continent,4,pejoratives
 Religious terrorism in Europe,Pejorative,Religious terrorism by continent,4,pejoratives
@@ -166,8 +165,14 @@ Sikh terrorism in Canada,Pejorative,Sikh terrorism,4,pejoratives
 Sikh terrorism in India,Pejorative,Sikh terrorism,4,pejoratives
 Sikh terrorist incidents,Pejorative,Sikh terrorism,4,pejoratives
 Victims of Sikh terrorism,Pejorative,Sikh terrorism,4,pejoratives
+Self-harm,Self-harm,,0,cruelty
 Torture,Torture,,0,cruelty
+Anorexia nervosa,Self-harm,Self-harm,1,cruelty
+Autocannibalism,Self-harm,Self-harm,1,cruelty
+Fiction about self-harm,Self-harm,Self-harm,1,cruelty
+Suicide,Self-harm,Self-harm,1,cruelty
 Black sites,Torture,Torture,1,cruelty
+Caning,Torture,Torture,1,cruelty
 Castration,Torture,Torture,1,cruelty
 Corporal punishments,Torture,Torture,1,cruelty
 Force-feeding,Torture,Torture,1,cruelty
@@ -190,11 +195,31 @@ Torture stubs,Torture,Torture,1,cruelty
 Trial by ordeal,Torture,Torture,1,cruelty
 United Nations Special Rapporteurs on torture,Torture,Torture,1,cruelty
 Waterboarding,Torture,Torture,1,cruelty
+Deaths from anorexia nervosa,Self-harm,Anorexia nervosa,2,cruelty
+Fictional characters with anorexia nervosa,Self-harm,Anorexia nervosa,2,cruelty
+Films about self-harm,Self-harm,Fiction about self-harm,2,cruelty
+Television episodes about self-harm,Self-harm,Fiction about self-harm,2,cruelty
+Assisted suicide,Self-harm,Suicide,2,cruelty
+Bullying and suicide,Self-harm,Suicide,2,cruelty
+History of suicide,Self-harm,Suicide,2,cruelty
+LGBTQ and suicide,Self-harm,Suicide,2,cruelty
+Religion and suicide,Self-harm,Suicide,2,cruelty
+Suicide-inducing parasitism,Self-harm,Suicide,2,cruelty
+Suicide-related lists,Self-harm,Suicide,2,cruelty
+Suicide and the Internet,Self-harm,Suicide,2,cruelty
+Suicide by city,Self-harm,Suicide,2,cruelty
+Suicide by country,Self-harm,Suicide,2,cruelty
+Suicide methods,Self-harm,Suicide,2,cruelty
+Suicide rates,Self-harm,Suicide,2,cruelty
+Suicide types,Self-harm,Suicide,2,cruelty
+Suicides,Self-harm,Suicide,2,cruelty
+Suicidologists,Self-harm,Suicide,2,cruelty
+Works about suicide,Self-harm,Suicide,2,cruelty
+Caning in Malaysia,Torture,Caning,2,cruelty
+Caning in Singapore,Torture,Caning,2,cruelty
 Hijra (South Asia),Torture,Castration,2,cruelty
 Veterinary castration,Torture,Castration,2,cruelty
 Blinded people,Torture,Corporal punishments,2,cruelty
-Caning in Malaysia,Torture,Corporal punishments,2,cruelty
-Caning in Singapore,Torture,Corporal punishments,2,cruelty
 Corporal punishment law,Torture,Corporal punishments,2,cruelty
 Corporal punishments by country,Torture,Corporal punishments,2,cruelty
 Physical restraint,Torture,Corporal punishments,2,cruelty
@@ -222,6 +247,7 @@ Rape by continent,Torture,Rape,2,cruelty
 Rape by country,Torture,Rape,2,cruelty
 Rape by decade,Torture,Rape,2,cruelty
 Rape by type,Torture,Rape,2,cruelty
+Rape committed by minors,Torture,Rape,2,cruelty
 Rapists,Torture,Rape,2,cruelty
 Works about rape,Torture,Rape,2,cruelty
 Deaths by Russian roulette,Torture,Russian roulette,2,cruelty
@@ -264,6 +290,7 @@ Torture in Bahrain,Torture,Torture by country,2,cruelty
 Torture in Bangladesh,Torture,Torture by country,2,cruelty
 Torture in Belarus,Torture,Torture by country,2,cruelty
 Torture in Brazil,Torture,Torture by country,2,cruelty
+Torture in Brunei,Torture,Torture by country,2,cruelty
 Torture in Cambodia,Torture,Torture by country,2,cruelty
 Torture in Canada,Torture,Torture by country,2,cruelty
 Torture in Chile,Torture,Torture by country,2,cruelty
@@ -276,6 +303,7 @@ Torture in Iraq,Torture,Torture by country,2,cruelty
 Torture in Israel,Torture,Torture by country,2,cruelty
 Torture in Japan,Torture,Torture by country,2,cruelty
 Torture in Lebanon,Torture,Torture by country,2,cruelty
+Torture in Malaysia,Torture,Torture by country,2,cruelty
 Torture in Mandatory Palestine,Torture,Torture by country,2,cruelty
 Torture in Morocco,Torture,Torture by country,2,cruelty
 Torture in North Korea,Torture,Torture by country,2,cruelty
@@ -283,6 +311,7 @@ Torture in Pakistan,Torture,Torture by country,2,cruelty
 Torture in Palestine,Torture,Torture by country,2,cruelty
 Torture in Russia,Torture,Torture by country,2,cruelty
 Torture in Saudi Arabia,Torture,Torture by country,2,cruelty
+Torture in Singapore,Torture,Torture by country,2,cruelty
 Torture in Spain,Torture,Torture by country,2,cruelty
 Torture in Syria,Torture,Torture by country,2,cruelty
 Torture in Turkey,Torture,Torture by country,2,cruelty
@@ -295,6 +324,75 @@ Torture in the United Kingdom,Torture,Torture by country,2,cruelty
 Torture in the United States,Torture,Torture by country,2,cruelty
 Medical experimentation on prisoners of war,Torture,Torture during wars,2,cruelty
 Torture by war,Torture,Torture during wars,2,cruelty
+Television episodes about suicide,Self-harm,Television episodes about self-harm,3,cruelty
+Assisted suicide in the United Kingdom,Self-harm,Assisted suicide,3,cruelty
+Assisted suicide in the United States,Self-harm,Assisted suicide,3,cruelty
+Assisted suicide methods,Self-harm,Assisted suicide,3,cruelty
+Euthanasia,Self-harm,Assisted suicide,3,cruelty
+Suicide of Megan Meier,Self-harm,Bullying and suicide,3,cruelty
+Suicide in World War II,Self-harm,History of suicide,3,cruelty
+Suicides by period,Self-harm,History of suicide,3,cruelty
+LGBTQ people who died by suicide,Self-harm,LGBTQ and suicide,3,cruelty
+Suicides by Jews during the Holocaust,Self-harm,Religion and suicide,3,cruelty
+Suicides by populated place,Self-harm,Suicide by city,3,cruelty
+Murder–suicides by country,Self-harm,Suicide by country,3,cruelty
+Politicians who died by suicide by nationality,Self-harm,Suicide by country,3,cruelty
+Suicide in Australia,Self-harm,Suicide by country,3,cruelty
+Suicide in Brazil,Self-harm,Suicide by country,3,cruelty
+Suicide in Canada,Self-harm,Suicide by country,3,cruelty
+Suicide in China,Self-harm,Suicide by country,3,cruelty
+Suicide in France,Self-harm,Suicide by country,3,cruelty
+Suicide in Germany,Self-harm,Suicide by country,3,cruelty
+Suicide in Guyana,Self-harm,Suicide by country,3,cruelty
+Suicide in India,Self-harm,Suicide by country,3,cruelty
+Suicide in Japan,Self-harm,Suicide by country,3,cruelty
+Suicide in Lithuania,Self-harm,Suicide by country,3,cruelty
+Suicide in Nepal,Self-harm,Suicide by country,3,cruelty
+Suicide in Pakistan,Self-harm,Suicide by country,3,cruelty
+Suicide in Romania,Self-harm,Suicide by country,3,cruelty
+Suicide in South Korea,Self-harm,Suicide by country,3,cruelty
+Suicide in Switzerland,Self-harm,Suicide by country,3,cruelty
+Suicide in the United Kingdom,Self-harm,Suicide by country,3,cruelty
+Suicide in the United States,Self-harm,Suicide by country,3,cruelty
+Suicides by country,Self-harm,Suicide by country,3,cruelty
+Euthanasia device,Self-harm,Suicide methods,3,cruelty
+Suicide bombing,Self-harm,Suicide methods,3,cruelty
+Suicide by firearm,Self-harm,Suicide methods,3,cruelty
+Suicide by hanging,Self-harm,Suicide methods,3,cruelty
+Suicide by jumping,Self-harm,Suicide methods,3,cruelty
+Suicide by poison,Self-harm,Suicide methods,3,cruelty
+Suicide by self-immolation,Self-harm,Suicide methods,3,cruelty
+Suicide by sharp object,Self-harm,Suicide methods,3,cruelty
+Suicide by starvation and dehydration,Self-harm,Suicide methods,3,cruelty
+Suicide by suffocation,Self-harm,Suicide methods,3,cruelty
+Suicide weapons,Self-harm,Suicide methods,3,cruelty
+Suicides by explosive device,Self-harm,Suicide methods,3,cruelty
+Suicides by method,Self-harm,Suicide methods,3,cruelty
+Vehicular suicide,Self-harm,Suicide methods,3,cruelty
+Filmed suicides,Self-harm,Suicide types,3,cruelty
+Forced suicides,Self-harm,Suicide types,3,cruelty
+Joint suicides,Self-harm,Suicide types,3,cruelty
+Mass suicides,Self-harm,Suicide types,3,cruelty
+Murder–suicides,Self-harm,Suicide types,3,cruelty
+Suicide attacks,Self-harm,Suicide types,3,cruelty
+Female suicides,Self-harm,Suicides,3,cruelty
+Fictional suicides,Self-harm,Suicides,3,cruelty
+Male suicides,Self-harm,Suicides,3,cruelty
+Murder–suicide perpetrators,Self-harm,Suicides,3,cruelty
+People who committed sati,Self-harm,Suicides,3,cruelty
+People who died by suicide in prison custody,Self-harm,Suicides,3,cruelty
+Suicides by continent,Self-harm,Suicides,3,cruelty
+Suicides by occupation,Self-harm,Suicides,3,cruelty
+Youth suicides,Self-harm,Suicides,3,cruelty
+Ballets about suicide,Self-harm,Works about suicide,3,cruelty
+Books about suicide,Self-harm,Works about suicide,3,cruelty
+Fiction about suicide,Self-harm,Works about suicide,3,cruelty
+Films about suicide,Self-harm,Works about suicide,3,cruelty
+Paintings about suicide,Self-harm,Works about suicide,3,cruelty
+Songs about suicide,Self-harm,Works about suicide,3,cruelty
+Suicidology journals,Self-harm,Works about suicide,3,cruelty
+Video games about suicide,Self-harm,Works about suicide,3,cruelty
+Works about Jonestown,Self-harm,Works about suicide,3,cruelty
 Hijra (South Asia) people,Torture,Hijra (South Asia),3,cruelty
 Hijras in popular culture,Torture,Hijra (South Asia),3,cruelty
 Corporal punishment case law,Torture,Corporal punishment law,3,cruelty
@@ -315,13 +413,13 @@ Genital piercings,Torture,Genital modification and mutilation,3,cruelty
 Male genital modification,Torture,Genital modification and mutilation,3,cruelty
 Activists against female genital mutilation,Torture,Female genital mutilation,3,cruelty
 Female genital mutilation by country,Torture,Female genital mutilation,3,cruelty
+Groups against female genital mutilation,Torture,Female genital mutilation,3,cruelty
 Works about female genital mutilation,Torture,Female genital mutilation,3,cruelty
 Individual instruments of torture,Torture,Instruments of torture,3,cruelty
 Instruments of torture by period,Torture,Instruments of torture,3,cruelty
 Punitive masks,Torture,Instruments of torture,3,cruelty
 Deaths by starvation,Torture,Starvation,3,cruelty
 Famines,Torture,Starvation,3,cruelty
-Suicide by starvation and dehydration,Torture,Starvation,3,cruelty
 Crimes against prisoners of war,Torture,Military prisoner abuse scandals,3,cruelty
 Detention centers during the Marcos dictatorship,Torture,Military prisoner abuse scandals,3,cruelty
 Prisoners murdered in military detention,Torture,Military prisoner abuse scandals,3,cruelty
@@ -414,6 +512,7 @@ Gang rape,Torture,Rape by type,3,cruelty
 Marital rape,Torture,Rape by type,3,cruelty
 Rape of males,Torture,Rape by type,3,cruelty
 Rape with foreign objects,Torture,Rape by type,3,cruelty
+Juvenile rapists,Torture,Rape committed by minors,3,cruelty
 Cultural depictions of rapists,Torture,Rapists,3,cruelty
 Female rapists,Torture,Rapists,3,cruelty
 Fictional rapists,Torture,Rapists,3,cruelty
@@ -483,7 +582,7 @@ Works about incest,Torture,Works about sexual abuse,3,cruelty
 Works about the Harvey Weinstein sexual abuse allegations,Torture,Works about sexual abuse,3,cruelty
 Mariticides,Torture,Intimate partner violence,3,cruelty
 Uxoricides,Torture,Intimate partner violence,3,cruelty
-2023–2026 Manipur conflict,Torture,Sexual violence at riots and crowd disturbances,3,cruelty
+Manipur conflict (2023–present),Torture,Sexual violence at riots and crowd disturbances,3,cruelty
 Sex crimes by continent,Torture,Sexual violence by continent,3,cruelty
 Sexual violence in Africa,Torture,Sexual violence by continent,3,cruelty
 Sexual violence in Asia,Torture,Sexual violence by continent,3,cruelty
@@ -494,6 +593,7 @@ Sexual violence in South America,Torture,Sexual violence by continent,3,cruelty
 Wartime sexual violence by continent,Torture,Sexual violence by continent,3,cruelty
 Sexual violence in South Africa,Torture,Sexual violence by country,3,cruelty
 Sexual violence in the United States,Torture,Sexual violence by country,3,cruelty
+Documentary films about wartime sexual violence,Torture,Wartime sexual violence,3,cruelty
 Genocidal rape,Torture,Wartime sexual violence,3,cruelty
 Wartime sexual violence by war,Torture,Wartime sexual violence,3,cruelty
 Supermax prisons,Torture,Solitary confinement in the United States,3,cruelty
@@ -518,6 +618,345 @@ Torture in England,Torture,Torture in the United Kingdom,3,cruelty
 Torture in Scotland,Torture,Torture in the United Kingdom,3,cruelty
 Extraordinary rendition program,Torture,Torture in the United States,3,cruelty
 Torture in the Israeli–Palestinian conflict,Torture,Torture by war,3,cruelty
+Television episodes about euthanasia,Self-harm,Television episodes about suicide,4,cruelty
+Euthanasia in the United Kingdom,Self-harm,Assisted suicide in the United Kingdom,4,cruelty
+Euthanasia in the United States,Self-harm,Assisted suicide in the United States,4,cruelty
+Suicide by cop,Self-harm,Assisted suicide methods,4,cruelty
+Suicide by seppuku,Self-harm,Assisted suicide methods,4,cruelty
+Animal euthanasia,Self-harm,Euthanasia,4,cruelty
+Deaths by euthanasia,Self-harm,Euthanasia,4,cruelty
+Euthanasia activists,Self-harm,Euthanasia,4,cruelty
+Euthanasia by country,Self-harm,Euthanasia,4,cruelty
+Euthanasia doctors,Self-harm,Euthanasia,4,cruelty
+Euthanasia law,Self-harm,Euthanasia,4,cruelty
+Euthanasia organizations,Self-harm,Euthanasia,4,cruelty
+Fiction about euthanasia,Self-harm,Euthanasia,4,cruelty
+Involuntary euthanasia,Self-harm,Euthanasia,4,cruelty
+Religion and euthanasia,Self-harm,Euthanasia,4,cruelty
+Senicide,Self-harm,Euthanasia,4,cruelty
+Nazis who died by suicide,Self-harm,Suicide in World War II,4,cruelty
+World War II suicide weapons of Japan,Self-harm,Suicide in World War II,4,cruelty
+16th-century suicides,Self-harm,Suicides by period,4,cruelty
+17th-century suicides,Self-harm,Suicides by period,4,cruelty
+18th-century suicides,Self-harm,Suicides by period,4,cruelty
+19th-century suicides,Self-harm,Suicides by period,4,cruelty
+20th-century suicides,Self-harm,Suicides by period,4,cruelty
+21st-century suicides,Self-harm,Suicides by period,4,cruelty
+Ancient suicides,Self-harm,Suicides by period,4,cruelty
+Medieval suicides,Self-harm,Suicides by period,4,cruelty
+Suicides by decade,Self-harm,Suicides by period,4,cruelty
+Suicides by year,Self-harm,Suicides by period,4,cruelty
+Transgender-related suicides,Self-harm,LGBTQ people who died by suicide,4,cruelty
+Suicide bombings by populated place,Self-harm,Suicides by populated place,4,cruelty
+Suicides in Belfast,Self-harm,Suicides by populated place,4,cruelty
+Suicides in Bristol,Self-harm,Suicides by populated place,4,cruelty
+Suicides in Madrid,Self-harm,Suicides by populated place,4,cruelty
+Suicides in Milan,Self-harm,Suicides by populated place,4,cruelty
+Suicides in Moscow,Self-harm,Suicides by populated place,4,cruelty
+Suicides in New York City,Self-harm,Suicides by populated place,4,cruelty
+Suicides in Oxford,Self-harm,Suicides by populated place,4,cruelty
+Suicides in Paris,Self-harm,Suicides by populated place,4,cruelty
+Suicides in Philadelphia,Self-harm,Suicides by populated place,4,cruelty
+Suicides in Singapore,Self-harm,Suicides by populated place,4,cruelty
+Suicides in Tokyo,Self-harm,Suicides by populated place,4,cruelty
+"Suicides in Washington, D.C.",Self-harm,Suicides by populated place,4,cruelty
+Suicides in Westminster,Self-harm,Suicides by populated place,4,cruelty
+Suicides in the City of London,Self-harm,Suicides by populated place,4,cruelty
+Murder–suicides in Afghanistan,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Albania,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Australia,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Austria,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Brazil,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Canada,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in China,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Croatia,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Denmark,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Finland,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in France,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Germany,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Indonesia,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Italy,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Japan,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Mexico,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in New Zealand,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Nigeria,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Pakistan,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Russia,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Serbia,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Somalia,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in South Korea,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Spain,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Sweden,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Switzerland,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Syria,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Thailand,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in Turkey,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in the Czech Republic,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in the Netherlands,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in the United Kingdom,Self-harm,Murder–suicides by country,4,cruelty
+Murder–suicides in the United States,Self-harm,Murder–suicides by country,4,cruelty
+Suicide bombings by country,Self-harm,Murder–suicides by country,4,cruelty
+Albanian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+American politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Ancient Roman politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Argentine politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Australian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Belarusian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Belgian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Brazilian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+British politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Canadian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Chilean politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Chinese politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Cuban politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Czechoslovak politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Dutch politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Estonian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Finnish politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+French politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+German politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Greek politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Haitian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Hungarian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Iranian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Irish politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Israeli politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Italian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Japanese politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Mexican politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+New Zealand politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Norwegian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Peruvian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Polish politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Politicians from Georgia (country) who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Romanian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Russian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Serbian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Slovenian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+South Korean politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Soviet politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Spanish politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Syrian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Taiwanese politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Turkish politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Ukrainian politicians who died by suicide,Self-harm,Politicians who died by suicide by nationality,4,cruelty
+Suicides in Brazil,Self-harm,Suicide in Brazil,4,cruelty
+Suicides in Canada,Self-harm,Suicide in Canada,4,cruelty
+Suicides in China,Self-harm,Suicide in China,4,cruelty
+Suicides in France,Self-harm,Suicide in France,4,cruelty
+Suicides in Germany,Self-harm,Suicide in Germany,4,cruelty
+Jonestown,Self-harm,Suicide in Guyana,4,cruelty
+Suicides in Guyana,Self-harm,Suicide in Guyana,4,cruelty
+Farmers who died by suicide in India,Self-harm,Suicide in India,4,cruelty
+Suicide bombings in India,Self-harm,Suicide in India,4,cruelty
+Suicides in India,Self-harm,Suicide in India,4,cruelty
+Suicides in Japan,Self-harm,Suicide in Japan,4,cruelty
+Suicides in Lithuania,Self-harm,Suicide in Lithuania,4,cruelty
+Suicides in Nepal,Self-harm,Suicide in Nepal,4,cruelty
+Suicides in Pakistan,Self-harm,Suicide in Pakistan,4,cruelty
+Suicides in Romania,Self-harm,Suicide in Romania,4,cruelty
+Suicides in South Korea,Self-harm,Suicide in South Korea,4,cruelty
+Suicides in Switzerland,Self-harm,Suicide in Switzerland,4,cruelty
+Suicides in the United Kingdom,Self-harm,Suicide in the United Kingdom,4,cruelty
+Farmers who died by suicide in the United States,Self-harm,Suicide in the United States,4,cruelty
+Suicides in the United States,Self-harm,Suicide in the United States,4,cruelty
+Military personnel who died by suicide by nationality,Self-harm,Suicides by country,4,cruelty
+Suicides in Afghanistan,Self-harm,Suicides by country,4,cruelty
+Suicides in Albania,Self-harm,Suicides by country,4,cruelty
+Suicides in Algeria,Self-harm,Suicides by country,4,cruelty
+Suicides in Angola,Self-harm,Suicides by country,4,cruelty
+Suicides in Argentina,Self-harm,Suicides by country,4,cruelty
+Suicides in Armenia,Self-harm,Suicides by country,4,cruelty
+Suicides in Australia,Self-harm,Suicides by country,4,cruelty
+Suicides in Austria,Self-harm,Suicides by country,4,cruelty
+Suicides in Azerbaijan,Self-harm,Suicides by country,4,cruelty
+Suicides in Bangladesh,Self-harm,Suicides by country,4,cruelty
+Suicides in Barbados,Self-harm,Suicides by country,4,cruelty
+Suicides in Belarus,Self-harm,Suicides by country,4,cruelty
+Suicides in Belgium,Self-harm,Suicides by country,4,cruelty
+Suicides in Belize,Self-harm,Suicides by country,4,cruelty
+Suicides in Bolivia,Self-harm,Suicides by country,4,cruelty
+Suicides in Bosnia and Herzegovina,Self-harm,Suicides by country,4,cruelty
+Suicides in Botswana,Self-harm,Suicides by country,4,cruelty
+Suicides in Bulgaria,Self-harm,Suicides by country,4,cruelty
+Suicides in Chile,Self-harm,Suicides by country,4,cruelty
+Suicides in Colombia,Self-harm,Suicides by country,4,cruelty
+Suicides in Costa Rica,Self-harm,Suicides by country,4,cruelty
+Suicides in Croatia,Self-harm,Suicides by country,4,cruelty
+Suicides in Cuba,Self-harm,Suicides by country,4,cruelty
+Suicides in Cyprus,Self-harm,Suicides by country,4,cruelty
+Suicides in Czechoslovakia,Self-harm,Suicides by country,4,cruelty
+Suicides in Denmark,Self-harm,Suicides by country,4,cruelty
+Suicides in Ecuador,Self-harm,Suicides by country,4,cruelty
+Suicides in Egypt,Self-harm,Suicides by country,4,cruelty
+Suicides in El Salvador,Self-harm,Suicides by country,4,cruelty
+Suicides in Equatorial Guinea,Self-harm,Suicides by country,4,cruelty
+Suicides in Estonia,Self-harm,Suicides by country,4,cruelty
+Suicides in Eswatini,Self-harm,Suicides by country,4,cruelty
+Suicides in Ethiopia,Self-harm,Suicides by country,4,cruelty
+Suicides in Finland,Self-harm,Suicides by country,4,cruelty
+Suicides in Georgia (country),Self-harm,Suicides by country,4,cruelty
+Suicides in Greece,Self-harm,Suicides by country,4,cruelty
+Suicides in Guatemala,Self-harm,Suicides by country,4,cruelty
+Suicides in Haiti,Self-harm,Suicides by country,4,cruelty
+Suicides in Honduras,Self-harm,Suicides by country,4,cruelty
+Suicides in Hungary,Self-harm,Suicides by country,4,cruelty
+Suicides in Iceland,Self-harm,Suicides by country,4,cruelty
+Suicides in Indonesia,Self-harm,Suicides by country,4,cruelty
+Suicides in Iran,Self-harm,Suicides by country,4,cruelty
+Suicides in Iraq,Self-harm,Suicides by country,4,cruelty
+Suicides in Ireland,Self-harm,Suicides by country,4,cruelty
+Suicides in Israel,Self-harm,Suicides by country,4,cruelty
+Suicides in Italy,Self-harm,Suicides by country,4,cruelty
+Suicides in Jordan,Self-harm,Suicides by country,4,cruelty
+Suicides in Kazakhstan,Self-harm,Suicides by country,4,cruelty
+Suicides in Kenya,Self-harm,Suicides by country,4,cruelty
+Suicides in Korea,Self-harm,Suicides by country,4,cruelty
+Suicides in Kuwait,Self-harm,Suicides by country,4,cruelty
+Suicides in Kyrgyzstan,Self-harm,Suicides by country,4,cruelty
+Suicides in Latvia,Self-harm,Suicides by country,4,cruelty
+Suicides in Lebanon,Self-harm,Suicides by country,4,cruelty
+Suicides in Luxembourg,Self-harm,Suicides by country,4,cruelty
+Suicides in Madagascar,Self-harm,Suicides by country,4,cruelty
+Suicides in Malawi,Self-harm,Suicides by country,4,cruelty
+Suicides in Mali,Self-harm,Suicides by country,4,cruelty
+Suicides in Mexico,Self-harm,Suicides by country,4,cruelty
+Suicides in Moldova,Self-harm,Suicides by country,4,cruelty
+Suicides in Monaco,Self-harm,Suicides by country,4,cruelty
+Suicides in Morocco,Self-harm,Suicides by country,4,cruelty
+Suicides in Namibia,Self-harm,Suicides by country,4,cruelty
+Suicides in New Zealand,Self-harm,Suicides by country,4,cruelty
+Suicides in Nicaragua,Self-harm,Suicides by country,4,cruelty
+Suicides in Nigeria,Self-harm,Suicides by country,4,cruelty
+Suicides in North Macedonia,Self-harm,Suicides by country,4,cruelty
+Suicides in Norway,Self-harm,Suicides by country,4,cruelty
+Suicides in Oman,Self-harm,Suicides by country,4,cruelty
+Suicides in Palau,Self-harm,Suicides by country,4,cruelty
+Suicides in Palestine,Self-harm,Suicides by country,4,cruelty
+Suicides in Paraguay,Self-harm,Suicides by country,4,cruelty
+Suicides in Peru,Self-harm,Suicides by country,4,cruelty
+Suicides in Poland,Self-harm,Suicides by country,4,cruelty
+Suicides in Portugal,Self-harm,Suicides by country,4,cruelty
+Suicides in Rhodesia,Self-harm,Suicides by country,4,cruelty
+Suicides in Russia,Self-harm,Suicides by country,4,cruelty
+Suicides in San Marino,Self-harm,Suicides by country,4,cruelty
+Suicides in Saudi Arabia,Self-harm,Suicides by country,4,cruelty
+Suicides in Serbia,Self-harm,Suicides by country,4,cruelty
+Suicides in Slovakia,Self-harm,Suicides by country,4,cruelty
+Suicides in Slovenia,Self-harm,Suicides by country,4,cruelty
+Suicides in Somalia,Self-harm,Suicides by country,4,cruelty
+Suicides in South Africa,Self-harm,Suicides by country,4,cruelty
+Suicides in Spain,Self-harm,Suicides by country,4,cruelty
+Suicides in Sri Lanka,Self-harm,Suicides by country,4,cruelty
+Suicides in Suriname,Self-harm,Suicides by country,4,cruelty
+Suicides in Sweden,Self-harm,Suicides by country,4,cruelty
+Suicides in Syria,Self-harm,Suicides by country,4,cruelty
+Suicides in Taiwan,Self-harm,Suicides by country,4,cruelty
+Suicides in Tanzania,Self-harm,Suicides by country,4,cruelty
+Suicides in Thailand,Self-harm,Suicides by country,4,cruelty
+Suicides in Togo,Self-harm,Suicides by country,4,cruelty
+Suicides in Trinidad and Tobago,Self-harm,Suicides by country,4,cruelty
+Suicides in Tunisia,Self-harm,Suicides by country,4,cruelty
+Suicides in Turkey,Self-harm,Suicides by country,4,cruelty
+Suicides in Uganda,Self-harm,Suicides by country,4,cruelty
+Suicides in Ukraine,Self-harm,Suicides by country,4,cruelty
+Suicides in Uruguay,Self-harm,Suicides by country,4,cruelty
+Suicides in Uzbekistan,Self-harm,Suicides by country,4,cruelty
+Suicides in Vatican City,Self-harm,Suicides by country,4,cruelty
+Suicides in Venezuela,Self-harm,Suicides by country,4,cruelty
+Suicides in Vietnam,Self-harm,Suicides by country,4,cruelty
+Suicides in Yemen,Self-harm,Suicides by country,4,cruelty
+Suicides in Yugoslavia,Self-harm,Suicides by country,4,cruelty
+Suicides in Zimbabwe,Self-harm,Suicides by country,4,cruelty
+Suicides in the Byzantine Empire,Self-harm,Suicides by country,4,cruelty
+Suicides in the Czech Republic,Self-harm,Suicides by country,4,cruelty
+Suicides in the Democratic Republic of the Congo,Self-harm,Suicides by country,4,cruelty
+Suicides in the Dominican Republic,Self-harm,Suicides by country,4,cruelty
+Suicides in the Holy Roman Empire,Self-harm,Suicides by country,4,cruelty
+Suicides in the Netherlands,Self-harm,Suicides by country,4,cruelty
+Suicides in the Ottoman Empire,Self-harm,Suicides by country,4,cruelty
+Suicides in the Philippines,Self-harm,Suicides by country,4,cruelty
+Suicides in the Solomon Islands,Self-harm,Suicides by country,4,cruelty
+Suicides in the Soviet Union,Self-harm,Suicides by country,4,cruelty
+Deaths by suicide bomber,Self-harm,Suicide bombing,4,cruelty
+Filmed suicide bombings,Self-harm,Suicide bombing,4,cruelty
+Suicide bombers,Self-harm,Suicide bombing,4,cruelty
+Suicide bombings by continent,Self-harm,Suicide bombing,4,cruelty
+Suicide bombings by decade,Self-harm,Suicide bombing,4,cruelty
+Suicide bombings by perpetrator,Self-harm,Suicide bombing,4,cruelty
+Suicide bombings by war,Self-harm,Suicide bombing,4,cruelty
+Suicide bombings by year,Self-harm,Suicide bombing,4,cruelty
+Suicide car and truck bombings,Self-harm,Suicide bombing,4,cruelty
+Suicides by firearm,Self-harm,Suicide by firearm,4,cruelty
+Suicides by hanging,Self-harm,Suicide by hanging,4,cruelty
+Suicides by jumping,Self-harm,Suicide by jumping,4,cruelty
+Suicides by poison,Self-harm,Suicide by poison,4,cruelty
+Suicides by self-immolation,Self-harm,Suicide by self-immolation,4,cruelty
+Suicides by sharp instrument,Self-harm,Suicide by sharp object,4,cruelty
+Suicides by starvation,Self-harm,Suicide by starvation and dehydration,4,cruelty
+Drowning,Self-harm,Suicide by suffocation,4,cruelty
+Suicides by asphyxiation,Self-harm,Suicide by suffocation,4,cruelty
+Suicides by drowning,Self-harm,Suicide by suffocation,4,cruelty
+Suicides by electrocution,Self-harm,Suicides by method,4,cruelty
+Suicides by freezing,Self-harm,Suicides by method,4,cruelty
+Suicides by gas,Self-harm,Suicides by method,4,cruelty
+Suicides by train,Self-harm,Suicides by method,4,cruelty
+Suicides in the United States by method,Self-harm,Suicides by method,4,cruelty
+Aviation accidents and incidents involving deliberate crashes,Self-harm,Vehicular suicide,4,cruelty
+Suicide by train,Self-harm,Vehicular suicide,4,cruelty
+Filmed murder–suicides,Self-harm,Filmed suicides,4,cruelty
+Forced suicides of Chinese people,Self-harm,Forced suicides,4,cruelty
+Joint suicides by Nazis,Self-harm,Joint suicides,4,cruelty
+Heaven's Gate (religious group),Self-harm,Mass suicides,4,cruelty
+Movement for the Restoration of the Ten Commandments of God,Self-harm,Mass suicides,4,cruelty
+Peoples Temple,Self-harm,Mass suicides,4,cruelty
+Siege of Masada,Self-harm,Mass suicides,4,cruelty
+Fiction about murder–suicide,Self-harm,Murder–suicides,4,cruelty
+Murder–suicides by continent,Self-harm,Murder–suicides,4,cruelty
+Kamikaze,Self-harm,Suicide attacks,4,cruelty
+Samson,Self-harm,Suicide attacks,4,cruelty
+September 11 attacks,Self-harm,Suicide attacks,4,cruelty
+Female suicide bombers,Self-harm,Female suicides,4,cruelty
+Happy Tree Friends,Self-harm,Fictional suicides,4,cruelty
+Kraven the Hunter,Self-harm,Fictional suicides,4,cruelty
+American Airlines Flight 11 hijackers,Self-harm,Murder–suicide perpetrators,4,cruelty
+American Airlines Flight 77 hijackers,Self-harm,Murder–suicide perpetrators,4,cruelty
+United Airlines Flight 175 hijackers,Self-harm,Murder–suicide perpetrators,4,cruelty
+United Airlines Flight 93 hijackers,Self-harm,Murder–suicide perpetrators,4,cruelty
+Murderers who died by suicide in prison custody,Self-harm,People who died by suicide in prison custody,4,cruelty
+Nazis who died by suicide in prison custody,Self-harm,People who died by suicide in prison custody,4,cruelty
+Suicides in Africa,Self-harm,Suicides by continent,4,cruelty
+Suicides in Asia,Self-harm,Suicides by continent,4,cruelty
+Suicides in Europe,Self-harm,Suicides by continent,4,cruelty
+Suicides in North America,Self-harm,Suicides by continent,4,cruelty
+Suicides in South America,Self-harm,Suicides by continent,4,cruelty
+Actors who died by suicide,Self-harm,Suicides by occupation,4,cruelty
+Artists who died by suicide,Self-harm,Suicides by occupation,4,cruelty
+Farmers who died by suicide,Self-harm,Suicides by occupation,4,cruelty
+Military personnel who died by suicide,Self-harm,Suicides by occupation,4,cruelty
+Politicians who died by suicide,Self-harm,Suicides by occupation,4,cruelty
+Religious leaders who died by suicide,Self-harm,Suicides by occupation,4,cruelty
+Royalty who died by suicide,Self-harm,Suicides by occupation,4,cruelty
+Students who died by suicide,Self-harm,Suicides by occupation,4,cruelty
+Youth suicides in Australia,Self-harm,Youth suicides,4,cruelty
+Youth suicides in Canada,Self-harm,Youth suicides,4,cruelty
+Youth suicides in the United Kingdom,Self-harm,Youth suicides,4,cruelty
+Youth suicides in the United States,Self-harm,Youth suicides,4,cruelty
+Books about Jonestown,Self-harm,Books about suicide,4,cruelty
+Non-fiction books about suicide,Self-harm,Books about suicide,4,cruelty
+Novels about suicide,Self-harm,Books about suicide,4,cruelty
+Fictional attempted suicides,Self-harm,Fiction about suicide,4,cruelty
+Hamlet,Self-harm,Fiction about suicide,4,cruelty
+Madama Butterfly,Self-harm,Fiction about suicide,4,cruelty
+Plays about suicide,Self-harm,Fiction about suicide,4,cruelty
+Short stories about suicide,Self-harm,Fiction about suicide,4,cruelty
+Suicide by train in fiction,Self-harm,Fiction about suicide,4,cruelty
+Television shows about suicide,Self-harm,Fiction about suicide,4,cruelty
+Documentary films about suicide,Self-harm,Films about suicide,4,cruelty
+Films about farmers' suicides in India,Self-harm,Films about suicide,4,cruelty
+Films about farmers' suicides in the United States,Self-harm,Films about suicide,4,cruelty
+Films about murder–suicide,Self-harm,Films about suicide,4,cruelty
+Paintings of Lucretia,Self-harm,Paintings about suicide,4,cruelty
 Hijra-related films,Torture,Hijras in popular culture,4,cruelty
 Tarring and feathering in the United States,Torture,Corporal punishments in the United States,4,cruelty
 Fetish clothing,Torture,BDSM equipment,4,cruelty
@@ -559,9 +998,7 @@ Medieval instruments of torture,Torture,Instruments of torture by period,4,cruel
 Modern instruments of torture,Torture,Instruments of torture by period,4,cruelty
 Man in the Iron Mask,Torture,Punitive masks,4,cruelty
 Child deaths by starvation,Torture,Deaths by starvation,4,cruelty
-Deaths from anorexia nervosa,Torture,Deaths by starvation,4,cruelty
 People executed by starvation,Torture,Deaths by starvation,4,cruelty
-Suicides by starvation,Torture,Deaths by starvation,4,cruelty
 Famines by century,Torture,Famines,4,cruelty
 Famines by continent,Torture,Famines,4,cruelty
 Famines by country,Torture,Famines,4,cruelty
@@ -591,6 +1028,7 @@ Rape trials in the United States,Torture,Rape trials,4,cruelty
 American people acquitted of rape,Torture,People acquitted of rape,4,cruelty
 People wrongfully convicted of rape,Torture,People acquitted of rape,4,cruelty
 Members of the clergy convicted of rape,Torture,People convicted of rape,4,cruelty
+Minors convicted of rape,Torture,People convicted of rape,4,cruelty
 People convicted of attempted rape,Torture,People convicted of rape,4,cruelty
 People convicted of rape by Finland,Torture,People convicted of rape,4,cruelty
 People convicted of rape by nationality,Torture,People convicted of rape,4,cruelty
@@ -855,7 +1293,6 @@ Books about satanic ritual abuse,Torture,Satanic ritual abuse,4,cruelty
 Satanic ritual abuse hysteria in the United States,Torture,Satanic ritual abuse,4,cruelty
 Fictional teenage parents,Torture,Teenage pregnancy,4,cruelty
 Teenage pregnancy in popular culture,Torture,Teenage pregnancy,4,cruelty
-Works about hebephilia,Torture,Works about child sexual abuse,4,cruelty
 Works about pedophilia,Torture,Works about child sexual abuse,4,cruelty
 American people convicted of indecent assault,Torture,American people convicted of sexual assault,4,cruelty
 British people convicted of indecent assault,Torture,British people convicted of sexual assault,4,cruelty
@@ -1148,6 +1585,7 @@ Child abduction in the United Kingdom,Child abuse,Violence against children in t
 Films about child abduction in the United States,Child abuse,Child abduction in the United States,4,child_abuse
 Kidnapped American children,Child abuse,Child abduction in the United States,4,child_abuse
 Lindbergh kidnapping,Child abuse,Child abduction in the United States,4,child_abuse
+American people convicted of child pornography offenses,Child abuse,Child sexual abuse in the United States,4,child_abuse
 Catholic Church child sexual abuse scandals in the United States,Child abuse,Child sexual abuse in the United States,4,child_abuse
 Child marriage in the United States,Child abuse,Child sexual abuse in the United States,4,child_abuse
 Connections of Jeffrey Epstein,Child abuse,Child sexual abuse in the United States,4,child_abuse
@@ -1268,13 +1706,11 @@ Kanjani Eight members,Child abuse,Kanjani Eight,4,child_abuse
 Kanjani Eight songs,Child abuse,Kanjani Eight,4,child_abuse
 Children who died in the Holocaust,Child abuse,Child murder in Europe,4,child_abuse
 Child murder in Mexico,Child abuse,Child murder in North America,4,child_abuse
-Jonestown,Child abuse,Child murder in South America,4,child_abuse
 Sex selection in China,Child abuse,Female infanticide,4,child_abuse
 Sex selection in India,Child abuse,Female infanticide,4,child_abuse
 Massacre of the Innocents in art,Child abuse,Massacre of the Innocents,4,child_abuse
 Films about child marriage,Child abuse,Works about child marriage,4,child_abuse
 Television episodes about child marriage,Child abuse,Works about child marriage,4,child_abuse
-American people convicted of child pornography offenses,Child abuse,People convicted of child pornography offenses,4,child_abuse
 Australian people convicted of child pornography offences,Child abuse,People convicted of child pornography offenses,4,child_abuse
 Canadian people convicted of child pornography offenses,Child abuse,People convicted of child pornography offenses,4,child_abuse
 English people convicted of child pornography offences,Child abuse,People convicted of child pornography offenses,4,child_abuse
@@ -1305,7 +1741,6 @@ Fictional victims of child sexual abuse,Child abuse,Fiction about child sexual a
 Literature about child sexual abuse,Child abuse,Fiction about child sexual abuse,4,child_abuse
 Plays about child sexual abuse,Child abuse,Fiction about child sexual abuse,4,child_abuse
 Television episodes about child sexual abuse,Child abuse,Fiction about child sexual abuse,4,child_abuse
-Literature about hebephilia,Child abuse,Works about hebephilia,4,child_abuse
 Films about pedophilia,Child abuse,Works about pedophilia,4,child_abuse
 Literature about pedophilia,Child abuse,Works about pedophilia,4,child_abuse
 Songs about pedophilia,Child abuse,Works about pedophilia,4,child_abuse
@@ -1328,6 +1763,7 @@ English murderers of children,Child abuse,British murderers of children,5,child_
 Scottish murderers of children,Child abuse,British murderers of children,5,child_abuse
 Welsh murderers of children,Child abuse,British murderers of children,5,child_abuse
 Columbine High School massacre,Child abuse,Child murder in Colorado,5,child_abuse
+United Air Lines Flight 629,Child abuse,Child murder in Colorado,5,child_abuse
 Sandy Hook Elementary School shooting,Child abuse,Child murder in Connecticut,5,child_abuse
 Oklahoma City bombing,Child abuse,Child murder in Oklahoma,5,child_abuse
 School shootings in Tennessee,Child abuse,Child murder in Tennessee,5,child_abuse
@@ -1347,7 +1783,6 @@ J Storm video albums,Child abuse,J Storm albums,5,child_abuse
 KAT-TUN albums,Child abuse,J Storm albums,5,child_abuse
 Children who died in Nazi concentration camps,Child abuse,Children who died in the Holocaust,5,child_abuse
 Jewish children who died in the Holocaust,Child abuse,Children who died in the Holocaust,5,child_abuse
-Works about Jonestown,Child abuse,Jonestown,5,child_abuse
 Films about sex selection in India,Child abuse,Sex selection in India,5,child_abuse
 Paintings of the Massacre of the Innocents,Child abuse,Massacre of the Innocents in art,5,child_abuse
 Novels about child prostitution,Child abuse,Books about child prostitution,5,child_abuse
@@ -1369,7 +1804,6 @@ Films about scandalous teacher–student relationships,Child abuse,Films about c
 Literature about child prostitution,Child abuse,Literature about child sexual abuse,5,child_abuse
 Novels about child sexual abuse,Child abuse,Literature about child sexual abuse,5,child_abuse
 Plays about incest,Child abuse,Plays about child sexual abuse,5,child_abuse
-Lolita,Child abuse,Literature about hebephilia,5,child_abuse
 Documentary films about pedophilia,Child abuse,Films about pedophilia,5,child_abuse
 George of the Jungle,Child abuse,Jungle men,6,child_abuse
 The Jungle Book,Child abuse,Jungle men,6,child_abuse
@@ -1418,7 +1852,6 @@ Kent State shootings,Child abuse,University and college shootings in the United 
 University of Texas tower shooting,Child abuse,University and college shootings in the United States,6,child_abuse
 Virginia Tech shooting,Child abuse,University and college shootings in the United States,6,child_abuse
 Cultural depictions of Emmett Till,Child abuse,Emmett Till,6,child_abuse
-Books about Jonestown,Child abuse,Works about Jonestown,6,child_abuse
 Films about child trafficking in India,Child abuse,Films about child trafficking,6,child_abuse
 Comfort women denial in South Korea,Child abuse,Comfort women denial,6,child_abuse
 Comfort women denial in Taiwan,Child abuse,Comfort women denial,6,child_abuse
@@ -1435,8 +1868,7 @@ A Nightmare on Elm Street (franchise) comics,Child abuse,A Nightmare on Elm Stre
 A Nightmare on Elm Street (franchise) films,Child abuse,A Nightmare on Elm Street (franchise) mass media,6,child_abuse
 A Nightmare on Elm Street (franchise) music,Child abuse,A Nightmare on Elm Street (franchise) mass media,6,child_abuse
 A Nightmare on Elm Street (franchise) novels,Child abuse,A Nightmare on Elm Street (franchise) mass media,6,child_abuse
-Lolita fashion,Child abuse,Lolita,6,child_abuse
-Works about Lolita,Child abuse,Lolita,6,child_abuse
+Lolita,Child abuse,Novels about child sexual abuse,6,child_abuse
 The Jungle Book characters,Child abuse,The Jungle Book,7,child_abuse
 The Jungle Book stories,Child abuse,The Jungle Book,7,child_abuse
 Works based on The Jungle Book,Child abuse,The Jungle Book,7,child_abuse
@@ -1453,6 +1885,8 @@ Impact of the Parkland high school shooting,Child abuse,Parkland high school sho
 Parkland high school shooting activists,Child abuse,Parkland high school shooting,7,child_abuse
 Works about the Parkland high school shooting,Child abuse,Parkland high school shooting,7,child_abuse
 Assassination of Charlie Kirk,Child abuse,School shootings in Utah,7,child_abuse
+Lolita fashion,Child abuse,Lolita,7,child_abuse
+Works about Lolita,Child abuse,Lolita,7,child_abuse
 Films based on The Jungle Book,Child abuse,Works based on The Jungle Book,8,child_abuse
 Television shows based on The Jungle Book,Child abuse,Works based on The Jungle Book,8,child_abuse
 The Jungle Book (franchise),Child abuse,Works based on The Jungle Book,8,child_abuse
@@ -1495,6 +1929,7 @@ Chronophilia,Paraphilias,Paraphilias,1,sexually_explicit
 Incest,Paraphilias,Paraphilias,1,sexually_explicit
 Indecent exposure,Paraphilias,Paraphilias,1,sexually_explicit
 Necrophilia,Paraphilias,Paraphilias,1,sexually_explicit
+Pedophilia,Paraphilias,Paraphilias,1,sexually_explicit
 Sexual sadism disorder,Paraphilias,Paraphilias,1,sexually_explicit
 Zoophilia,Paraphilias,Paraphilias,1,sexually_explicit
 Zoosadism,Paraphilias,Paraphilias,1,sexually_explicit
@@ -1514,7 +1949,7 @@ Sacred prostitution,Prostitution,Prostitution,1,sexually_explicit
 Sex workers' rights,Prostitution,Prostitution,1,sexually_explicit
 Violence against sex workers,Prostitution,Prostitution,1,sexually_explicit
 Works about prostitution,Prostitution,Prostitution,1,sexually_explicit
-Arabic sex manuals,Sex manuals,Sex manuals,1,sexually_explicit
+Arabic-language sex manuals,Sex manuals,Sex manuals,1,sexually_explicit
 Kamashastra,Sex manuals,Sex manuals,1,sexually_explicit
 Anal sex toys,Sex toys,Sex toys,1,sexually_explicit
 Dildos,Sex toys,Sex toys,1,sexually_explicit
@@ -1599,14 +2034,15 @@ WikiProject Pornography articles,Pornograph,WikiProject Pornography,1,sexually_e
 WikiProject Pornography participants,Pornograph,WikiProject Pornography,1,sexually_explicit
 Ejaculation inducing devices,Orgasm,Ejaculation,2,sexually_explicit
 Male masturbation,Orgasm,Ejaculation,2,sexually_explicit
-Novels about ephebophilia,Paraphilias,Chronophilia,2,sexually_explicit
-Pedophilia,Paraphilias,Chronophilia,2,sexually_explicit
 Cousin relationships,Paraphilias,Incest,2,sexually_explicit
 Incestuous animals,Paraphilias,Incest,2,sexually_explicit
 People convicted of incest,Paraphilias,Incest,2,sexually_explicit
 Streaking,Paraphilias,Indecent exposure,2,sexually_explicit
 Fiction about necrophilia,Paraphilias,Necrophilia,2,sexually_explicit
 Necrophiles,Paraphilias,Necrophilia,2,sexually_explicit
+Child sexuality,Paraphilias,Pedophilia,2,sexually_explicit
+Pedophile advocacy,Paraphilias,Pedophilia,2,sexually_explicit
+Pedophilia by country,Paraphilias,Pedophilia,2,sexually_explicit
 People with sexual sadism disorder,Paraphilias,Sexual sadism disorder,2,sexually_explicit
 Animal pornography,Paraphilias,Zoophilia,2,sexually_explicit
 Zoophilia in culture,Paraphilias,Zoophilia,2,sexually_explicit
@@ -1861,10 +2297,6 @@ Feminist pornography,Erotic,Women's erotica and pornography,2,sexually_explicit
 Pornographic women's magazines,Erotic,Women's erotica and pornography,2,sexually_explicit
 Pornography articles by importance,Pornograph,WikiProject Pornography articles,2,sexually_explicit
 Pornography articles by quality,Pornograph,WikiProject Pornography articles,2,sexually_explicit
-Satyricon,Paraphilias,Novels about ephebophilia,3,sexually_explicit
-Child sexuality,Paraphilias,Pedophilia,3,sexually_explicit
-Pedophile advocacy,Paraphilias,Pedophilia,3,sexually_explicit
-Pedophilia by country,Paraphilias,Pedophilia,3,sexually_explicit
 Cousin marriage,Paraphilias,Cousin relationships,3,sexually_explicit
 Streakers,Paraphilias,Streaking,3,sexually_explicit
 Films about necrophilia,Paraphilias,Fiction about necrophilia,3,sexually_explicit
@@ -1872,6 +2304,9 @@ Novels about necrophilia,Paraphilias,Fiction about necrophilia,3,sexually_explic
 Pornographic zombie films,Paraphilias,Fiction about necrophilia,3,sexually_explicit
 Television episodes about necrophilia,Paraphilias,Fiction about necrophilia,3,sexually_explicit
 Female necrophiles,Paraphilias,Necrophiles,3,sexually_explicit
+Paedophile Information Exchange people,Paraphilias,Pedophile advocacy,3,sexually_explicit
+Pro-pedophile advocates,Paraphilias,Pedophile advocacy,3,sexually_explicit
+Pedophilia in the United States,Paraphilias,Pedophilia by country,3,sexually_explicit
 Brothel owners and madams by nationality,Prostitution,Brothel owners and madams,3,sexually_explicit
 Fictional brothel owners and madams,Prostitution,Brothel owners and madams,3,sexually_explicit
 Brothels in Paris,Prostitution,Brothels in France,3,sexually_explicit
@@ -2148,7 +2583,6 @@ Fetish photographers,Sexual fetishism,Fetish artists,3,sexually_explicit
 Bisexual pornography,Sexual fetishism,Fetishization of bisexuality,3,sexually_explicit
 Bisexuality-related sexploitation films,Sexual fetishism,Fetishization of bisexuality,3,sexually_explicit
 Boys' love,Sexual fetishism,Fetishization of bisexuality,3,sexually_explicit
-Yuri (genre),Sexual fetishism,Fetishization of bisexuality,3,sexually_explicit
 Gay-related sexploitation films,Sexual fetishism,Fetishization of gay men,3,sexually_explicit
 Gay male pornography,Sexual fetishism,Fetishization of gay men,3,sexually_explicit
 Lesbian-related sexploitation films,Sexual fetishism,Fetishization of lesbianism,3,sexually_explicit
@@ -2161,6 +2595,7 @@ LGBTQ pornographic magazines,Sexual fetishism,LGBTQ pornography,3,sexually_expli
 Queer pornography,Sexual fetishism,LGBTQ pornography,3,sexually_explicit
 Butch and femme,Sexual slang,Lesbian slang,3,sexually_explicit
 Hentai,Sexual slang,Japanese sex terms,3,sexually_explicit
+Yuri (genre),Sexual slang,Japanese sex terms,3,sexually_explicit
 Lesbianism-related lists,Sexuality-related lists,Homosexuality-related lists,3,sexually_explicit
 Lists of animals displaying homosexual behavior,Sexuality-related lists,Homosexuality-related lists,3,sexually_explicit
 Masters of Sex episodes,Erotic,Masters of Sex,3,sexually_explicit
@@ -2216,6 +2651,7 @@ Erotic novel stubs,Erotic,Erotic novels,3,sexually_explicit
 Erotic novels by country,Erotic,Erotic novels,3,sexually_explicit
 Erotic romance novels,Erotic,Erotic novels,3,sexually_explicit
 Pornographic novels,Erotic,Erotic novels,3,sexually_explicit
+Satyricon,Erotic,Erotic novels,3,sexually_explicit
 Erotic short story collections,Erotic,Erotic short stories,3,sexually_explicit
 Erotic horror,Erotic,Speculative fiction erotica,3,sexually_explicit
 Science fiction erotica,Erotic,Speculative fiction erotica,3,sexually_explicit
@@ -2394,10 +2830,6 @@ NA-Class Pornography pages,Pornograph,Pornography articles by quality,3,sexually
 Start-Class Pornography articles,Pornograph,Pornography articles by quality,3,sexually_explicit
 Stub-Class Pornography articles,Pornograph,Pornography articles by quality,3,sexually_explicit
 Unassessed Pornography articles,Pornograph,Pornography articles by quality,3,sexually_explicit
-Works based on the Satyricon,Paraphilias,Satyricon,4,sexually_explicit
-Paedophile Information Exchange people,Paraphilias,Pedophile advocacy,4,sexually_explicit
-Pro-pedophile advocates,Paraphilias,Pedophile advocacy,4,sexually_explicit
-Pedophilia in the United States,Paraphilias,Pedophilia by country,4,sexually_explicit
 Fiction about cousin marriage,Paraphilias,Cousin marriage,4,sexually_explicit
 Fiction about cousin relationships,Paraphilias,Works about cousin relationships,4,sexually_explicit
 Anime and manga about incest,Paraphilias,Fiction about incest,4,sexually_explicit
@@ -2407,6 +2839,7 @@ Films about incest,Paraphilias,Fiction about incest,4,sexually_explicit
 Television shows about incest,Paraphilias,Fiction about incest,4,sexually_explicit
 Books about the Oedipus complex,Paraphilias,Works about parent-child incest,4,sexually_explicit
 Films about parent-child incest,Paraphilias,Works about parent-child incest,4,sexually_explicit
+NAMBLA people,Paraphilias,Pro-pedophile advocates,4,sexually_explicit
 Puerto Rican brothel owners and madams,Prostitution,Brothel owners and madams by nationality,4,sexually_explicit
 American courtesans,Prostitution,Courtesans by nationality,4,sexually_explicit
 Ancient Roman courtesans,Prostitution,Courtesans by nationality,4,sexually_explicit
@@ -2553,6 +2986,7 @@ Erectile dysfunction drugs,Sexual emotions,Sexual dysfunction drugs,4,sexually_e
 Female sexual dysfunction drugs,Sexual emotions,Sexual dysfunction drugs,4,sexually_explicit
 Premature ejaculation drugs,Sexual emotions,Sexual dysfunction drugs,4,sexually_explicit
 Hellraiser films,Sexual fetishism,BDSM in films,4,sexually_explicit
+Films based on Venus in Furs,Sexual fetishism,Dominatrices in films,4,sexually_explicit
 Dominatrices by nationality,Sexual fetishism,Dominatrices,4,sexually_explicit
 Fictional dominatrices,Sexual fetishism,Dominatrices,4,sexually_explicit
 Gay-related BDSM films,Sexual fetishism,Gay male BDSM,4,sexually_explicit
@@ -2620,15 +3054,6 @@ Shōnen-ai,Sexual fetishism,Boys' love,4,sexually_explicit
 Yaoi light novels,Sexual fetishism,Boys' love,4,sexually_explicit
 Yaoi manga magazines,Sexual fetishism,Boys' love,4,sexually_explicit
 Yaoi video games,Sexual fetishism,Boys' love,4,sexually_explicit
-Girls' love television series,Sexual fetishism,Yuri (genre),4,sexually_explicit
-Yuri (genre) adapted into films,Sexual fetishism,Yuri (genre),4,sexually_explicit
-Yuri (genre) anime and manga,Sexual fetishism,Yuri (genre),4,sexually_explicit
-Yuri (genre) images,Sexual fetishism,Yuri (genre),4,sexually_explicit
-Yuri (genre) light novels,Sexual fetishism,Yuri (genre),4,sexually_explicit
-Yuri (genre) manga magazines,Sexual fetishism,Yuri (genre),4,sexually_explicit
-Yuri (genre) manhwa,Sexual fetishism,Yuri (genre),4,sexually_explicit
-Yuri (genre) video games,Sexual fetishism,Yuri (genre),4,sexually_explicit
-Yuri (genre) webtoons,Sexual fetishism,Yuri (genre),4,sexually_explicit
 Actors in gay pornographic films,Sexual fetishism,Gay male pornography,4,sexually_explicit
 Directors of gay pornographic films,Sexual fetishism,Gay male pornography,4,sexually_explicit
 Films about gay male pornography,Sexual fetishism,Gay male pornography,4,sexually_explicit
@@ -2656,6 +3081,15 @@ Hentai creators,Sexual slang,Hentai,4,sexually_explicit
 Hentai doujin,Sexual slang,Hentai,4,sexually_explicit
 Lolicon,Sexual slang,Hentai,4,sexually_explicit
 Pornographic manga magazines,Sexual slang,Hentai,4,sexually_explicit
+Girls' love television series,Sexual slang,Yuri (genre),4,sexually_explicit
+Yuri (genre) adapted into films,Sexual slang,Yuri (genre),4,sexually_explicit
+Yuri (genre) anime and manga,Sexual slang,Yuri (genre),4,sexually_explicit
+Yuri (genre) images,Sexual slang,Yuri (genre),4,sexually_explicit
+Yuri (genre) light novels,Sexual slang,Yuri (genre),4,sexually_explicit
+Yuri (genre) manga magazines,Sexual slang,Yuri (genre),4,sexually_explicit
+Yuri (genre) manhwa,Sexual slang,Yuri (genre),4,sexually_explicit
+Yuri (genre) video games,Sexual slang,Yuri (genre),4,sexually_explicit
+Yuri (genre) webtoons,Sexual slang,Yuri (genre),4,sexually_explicit
 Children of Clytemnestra,Sexual violence,Clytemnestra,4,sexually_explicit
 Fictional mariticides,Sexual violence,Fiction about mariticide,4,sexually_explicit
 Fictional uxoricides,Sexual violence,Fiction about uxoricide,4,sexually_explicit
@@ -2877,6 +3311,7 @@ Chinese erotic novels,Erotic,Erotic novels by country,4,sexually_explicit
 French erotic novels,Erotic,Erotic novels by country,4,sexually_explicit
 German erotic novels,Erotic,Erotic novels by country,4,sexually_explicit
 Japanese erotic novels,Erotic,Erotic novels by country,4,sexually_explicit
+Works based on the Satyricon,Erotic,Satyricon,4,sexually_explicit
 Love poems,Erotic,Poems about sexuality,4,sexually_explicit
 Paintings based on the Song of Songs,Erotic,Song of Songs,4,sexually_explicit
 Song of Songs chapters,Erotic,Song of Songs,4,sexually_explicit
@@ -3167,7 +3602,6 @@ List-Class Unknown-importance Pornography articles,Pornograph,Unknown-importance
 Start-Class Unknown-importance Pornography articles,Pornograph,Unknown-importance Pornography articles,4,sexually_explicit
 Stub-Class Unknown-importance Pornography articles,Pornograph,Unknown-importance Pornography articles,4,sexually_explicit
 Unassessed Unknown-importance Pornography articles,Pornograph,Unknown-importance Pornography articles,4,sexually_explicit
-NAMBLA people,Paraphilias,Pro-pedophile advocates,5,sexually_explicit
 Vampire Knight,Paraphilias,Anime and manga about incest,5,sexually_explicit
 Clueless,Paraphilias,Films about incest,5,sexually_explicit
 Films about sibling incest,Paraphilias,Films about incest,5,sexually_explicit
@@ -3180,6 +3614,7 @@ Welsh female prostitutes,Prostitution,British female prostitutes,5,sexually_expl
 English male prostitutes,Prostitution,British male prostitutes,5,sexually_explicit
 Qiyan from the Abbasid Caliphate,Prostitution,Qiyan,5,sexually_explicit
 Films about prostitution in Hong Kong,Prostitution,Works about prostitution in Hong Kong,5,sexually_explicit
+Non-fiction books about Jack the Ripper,Prostitution,Non-fiction books about British prostitution,5,sexually_explicit
 Films about prostitution in Paris,Prostitution,Works about prostitution in Paris,5,sexually_explicit
 Films based on Camille,Prostitution,Films about prostitution in France,5,sexually_explicit
 Films based on Les Misérables,Prostitution,Films about prostitution in France,5,sexually_explicit
@@ -3189,7 +3624,7 @@ South African pornographic film directors,Prostitution,South African pornographe
 Cultural depictions of Jack the Ripper,Prostitution,Jack the Ripper,5,sexually_explicit
 Historians of Jack the Ripper,Prostitution,Jack the Ripper,5,sexually_explicit
 Jack the Ripper suspects,Prostitution,Jack the Ripper,5,sexually_explicit
-Devdas films,Prostitution,Films about courtesans in India,5,sexually_explicit
+Films based on Devdas,Prostitution,Films about courtesans in India,5,sexually_explicit
 Documentary films about sex trafficking,Prostitution,Documentary films about human trafficking,5,sexually_explicit
 Slumdog Millionaire,Prostitution,Films about human trafficking in India,5,sexually_explicit
 Gilgamesh,Prostitution,Characters in the Epic of Gilgamesh,5,sexually_explicit
@@ -3208,6 +3643,7 @@ Mexican dominatrices,Sexual fetishism,Dominatrices by nationality,5,sexually_exp
 Gay-related vampire films,Sexual fetishism,Gay-related BDSM films,5,sexually_explicit
 Bisexuality-related vampire films,Sexual fetishism,Bisexuality-related BDSM films,5,sexually_explicit
 Lesbian vampire films,Sexual fetishism,LGBTQ-related vampire films,5,sexually_explicit
+Carmilla,Sexual fetishism,Lesbian vampire media,5,sexually_explicit
 Conan the Barbarian novels by Robert E. Howard,Sexual fetishism,Conan the Barbarian books by Robert E. Howard,5,sexually_explicit
 Aladdin (franchise) character redirects,Sexual fetishism,Aladdin (franchise) characters,5,sexually_explicit
 Arabian Coast (Tokyo DisneySea),Sexual fetishism,Aladdin (franchise) in amusement parks,5,sexually_explicit
@@ -3236,13 +3672,6 @@ Philippine boys' love television series,Sexual fetishism,Boys' love television s
 South Korean boys' love television series,Sexual fetishism,Boys' love television series,5,sexually_explicit
 Taiwanese boys' love television series,Sexual fetishism,Boys' love television series,5,sexually_explicit
 Thai boys' love television series,Sexual fetishism,Boys' love television series,5,sexually_explicit
-Girls' love television series posters,Sexual fetishism,Girls' love television series,5,sexually_explicit
-Japanese girls' love television series,Sexual fetishism,Girls' love television series,5,sexually_explicit
-Thai girls' love television series,Sexual fetishism,Girls' love television series,5,sexually_explicit
-Le Chevalier D'Eon,Sexual fetishism,Yuri (genre) anime and manga,5,sexually_explicit
-Maria-sama ga Miteru,Sexual fetishism,Yuri (genre) anime and manga,5,sexually_explicit
-Revolutionary Girl Utena,Sexual fetishism,Yuri (genre) anime and manga,5,sexually_explicit
-The Rose of Versailles,Sexual fetishism,Yuri (genre) anime and manga,5,sexually_explicit
 American actors in gay pornographic films,Sexual fetishism,Actors in gay pornographic films,5,sexually_explicit
 British actors in gay pornographic films,Sexual fetishism,Actors in gay pornographic films,5,sexually_explicit
 Canadian actors in gay pornographic films,Sexual fetishism,Actors in gay pornographic films,5,sexually_explicit
@@ -3251,6 +3680,13 @@ American gay pornographic film studios,Sexual fetishism,Gay male pornography in 
 Sweetheart Video,Sexual fetishism,Lesbian pornographic film studios,5,sexually_explicit
 Transgender pornographic film actresses,Sexual fetishism,Transgender pornographic film actors,5,sexually_explicit
 Hentai doujin creators,Sexual slang,Hentai creators,5,sexually_explicit
+Girls' love television series posters,Sexual slang,Girls' love television series,5,sexually_explicit
+Japanese girls' love television series,Sexual slang,Girls' love television series,5,sexually_explicit
+Thai girls' love television series,Sexual slang,Girls' love television series,5,sexually_explicit
+Maria-sama ga Miteru,Sexual slang,Yuri (genre) anime and manga,5,sexually_explicit
+Revolutionary Girl Utena,Sexual slang,Yuri (genre) anime and manga,5,sexually_explicit
+The Rose of Versailles,Sexual slang,Yuri (genre) anime and manga,5,sexually_explicit
+Yuri (genre) manga cover images,Sexual slang,Yuri (genre) anime and manga,5,sexually_explicit
 Iphigenia,Sexual violence,Children of Clytemnestra,5,sexually_explicit
 Orestes,Sexual violence,Children of Clytemnestra,5,sexually_explicit
 Bluebeard,Sexual violence,Fictional uxoricides,5,sexually_explicit
@@ -3800,6 +4236,7 @@ Celery,Sexual emotions,Aphrodisiac foods,6,sexually_explicit
 English dominatrices,Sexual fetishism,British dominatrices,6,sexually_explicit
 Bisexual women-related vampire films,Sexual fetishism,Bisexuality-related vampire films,6,sexually_explicit
 The Karnstein Trilogy,Sexual fetishism,Lesbian vampire films,6,sexually_explicit
+Films based on Carmilla,Sexual fetishism,Carmilla,6,sexually_explicit
 Japanese boys' love film posters,Sexual fetishism,Boys' love film posters,6,sexually_explicit
 Chinese boys' love television series posters,Sexual fetishism,Boys' love television series posters,6,sexually_explicit
 Hong Kong boys' love television series posters,Sexual fetishism,Boys' love television series posters,6,sexually_explicit
@@ -3807,9 +4244,9 @@ Japanese boys' love television series posters,Sexual fetishism,Boys' love televi
 South Korean boys' love television series posters,Sexual fetishism,Boys' love television series posters,6,sexually_explicit
 Taiwanese boys' love television series posters,Sexual fetishism,Boys' love television series posters,6,sexually_explicit
 Thai boys' love television series posters,Sexual fetishism,Boys' love television series posters,6,sexually_explicit
-Thai girls' love television series posters,Sexual fetishism,Girls' love television series posters,6,sexually_explicit
-The Rose of Versailles images,Sexual fetishism,The Rose of Versailles,6,sexually_explicit
 English actors in gay pornographic films,Sexual fetishism,British actors in gay pornographic films,6,sexually_explicit
+Thai girls' love television series posters,Sexual slang,Girls' love television series posters,6,sexually_explicit
+The Rose of Versailles images,Sexual slang,The Rose of Versailles,6,sexually_explicit
 Operas based on Iphigenia in Tauris,Sexual violence,Iphigenia,6,sexually_explicit
 Works based on Iphigenia in Aulis,Sexual violence,Iphigenia,6,sexually_explicit
 Works based on Bluebeard,Sexual violence,Bluebeard,6,sexually_explicit
@@ -3975,7 +4412,6 @@ Xtreme Pro Wrestling,Erotic,Extreme Associates,6,sexually_explicit
 Pornography in Los Angeles,Erotic,Pornography in California,6,sexually_explicit
 Pornography in San Francisco,Erotic,Pornography in California,6,sexually_explicit
 Vampire Knight character redirects,Paraphilias,Vampire Knight characters,7,sexually_explicit
-Non-fiction books about Jack the Ripper,Prostitution,Books about Jack the Ripper,7,sexually_explicit
 Novels about Jack the Ripper,Prostitution,Books about Jack the Ripper,7,sexually_explicit
 Television episodes about Jack the Ripper,Prostitution,Television series about Jack the Ripper,7,sexually_explicit
 Al-Lat,Prostitution,Astarte,7,sexually_explicit
@@ -4031,6 +4467,7 @@ Cultural depictions of Hugh Hefner,Erotic,Playboy people,7,sexually_explicit
 Playboy Playmates,Erotic,Playboy people,7,sexually_explicit
 Playboy cartoonists,Erotic,Playboy people,7,sexually_explicit
 Playboy illustrators,Erotic,Playboy people,7,sexually_explicit
+Fate/stay night anime DVD covers,Erotic,Fate/stay night anime,7,sexually_explicit
 Lists of Fate/stay night episodes,Erotic,Fate/stay night anime,7,sexually_explicit
 Best Actor AVN Award winners,Erotic,AVN Award winners,7,sexually_explicit
 Best Supporting Actor AVN Award winners,Erotic,AVN Award winners,7,sexually_explicit
@@ -4402,7 +4839,6 @@ Deobandis,Religious fanaticism,Deobandi movement,4,hateful_ideologies
 Deobandism studies,Religious fanaticism,Deobandi movement,4,hateful_ideologies
 1998 United States embassy bombings,Religious fanaticism,Islamic fundamentalism in the United States,4,hateful_ideologies
 Islamic State terrorist incidents in the United States,Religious fanaticism,Islamic fundamentalism in the United States,4,hateful_ideologies
-September 11 attacks,Religious fanaticism,Islamic fundamentalism in the United States,4,hateful_ideologies
 Hamas,Religious fanaticism,Islamic nationalism,4,hateful_ideologies
 Iranian Revolution,Religious fanaticism,Islamic nationalism,4,hateful_ideologies
 Muslim nationalism in South Asia,Religious fanaticism,Islamic nationalism,4,hateful_ideologies
@@ -4463,7 +4899,6 @@ Jewish religious Zionism,Religious fanaticism,Jewish religious nationalism,4,hat
 Maccabean Revolt,Religious fanaticism,Jewish religious nationalism,4,hateful_ideologies
 Israeli apartheid,Religious fanaticism,Jewish supremacy,4,hateful_ideologies
 Kahanism,Religious fanaticism,Jewish supremacy,4,hateful_ideologies
-Terrorist incidents attributed to Zionist militant groups,Religious fanaticism,Jewish terrorism,4,hateful_ideologies
 Islamism in Afghanistan,Religious fanaticism,Islamism by country,4,hateful_ideologies
 Islamism in Algeria,Religious fanaticism,Islamism by country,4,hateful_ideologies
 Islamism in Australia,Religious fanaticism,Islamism by country,4,hateful_ideologies
@@ -4659,6 +5094,10 @@ Christian terrorist incidents in Europe,Religious fanaticism,Christian terrorist
 Christian terrorist incidents in the United States,Religious fanaticism,Christian terrorist incidents,4,hateful_ideologies
 Hindutva terrorist incidents,Religious fanaticism,Hindu terrorist incidents,4,hateful_ideologies
 Bajrang Dal,Religious fanaticism,Hindutva terrorism,4,hateful_ideologies
+Haganah attacks,Religious fanaticism,Terrorist incidents attributed to Zionist militant groups,4,hateful_ideologies
+Irgun attacks,Religious fanaticism,Terrorist incidents attributed to Zionist militant groups,4,hateful_ideologies
+Israeli settler violence,Religious fanaticism,Terrorist incidents attributed to Zionist militant groups,4,hateful_ideologies
+Lehi (militant group) attacks,Religious fanaticism,Terrorist incidents attributed to Zionist militant groups,4,hateful_ideologies
 19th-century religious terrorist incidents,Religious fanaticism,Religious terrorist incidents by century,4,hateful_ideologies
 20th-century religious terrorist incidents,Religious fanaticism,Religious terrorist incidents by century,4,hateful_ideologies
 21st-century religious terrorist incidents,Religious fanaticism,Religious terrorist incidents by century,4,hateful_ideologies
@@ -4815,6 +5254,7 @@ Women lynching victims in the United States,White nationalism,Lynching victims i
 Films about lynching in the United States,White nationalism,Works about lynching in the United States,4,hateful_ideologies
 Lynching memorials,White nationalism,Works about lynching in the United States,4,hateful_ideologies
 Republican Front politicians,White nationalism,Rhodesian Front politicians,4,hateful_ideologies
+Confederate States of America politicians,White nationalism,American white separatists,4,hateful_ideologies
 Fire-Eaters,White nationalism,American white separatists,4,hateful_ideologies
 National Socialist Movement (United States) members,White nationalism,American white separatists,4,hateful_ideologies
 Neo-Confederates,White nationalism,American white separatists,4,hateful_ideologies
